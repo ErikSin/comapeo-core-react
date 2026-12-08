@@ -34,6 +34,11 @@ node_modules/
 
 # package output directory
 dist/
+# Exception for this fork: dist/ is committed deliberately, since this
+# package is consumed as a git dependency (no npm publish) and has no
+# "prepare" script to build it via tshy on install. See
+# docs/adr/0001-add-todo-data-type.md.
+!dist/
 
 # tshy build output
 .tshy-build/
