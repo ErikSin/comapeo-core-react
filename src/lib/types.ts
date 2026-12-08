@@ -2,7 +2,7 @@ import type { ComapeoDoc, ComapeoValue } from '@comapeo/core/schema.js'
 
 export type WriteableDocumentType = Extract<
 	ComapeoDoc['schemaName'],
-	'field' | 'observation' | 'preset' | 'track' | 'remoteDetectionAlert'
+	'field' | 'observation' | 'preset' | 'track' | 'remoteDetectionAlert' | 'todo'
 >
 export type WriteableValue<D extends WriteableDocumentType> = Extract<
 	ComapeoValue,
